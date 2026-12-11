@@ -184,5 +184,41 @@
     "source": null,
     "en": "Stone courtyard enclosure and wooden bell tower at the Holy Saviour church",
     "zh": "圣救世主教堂庭院的石砌围墙及木钟楼"
+  },
+  "st-demetrius-church": {
+    "src": "/nearby/st-demetrius-church.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Skopje-St-Demetrius-church.jpg",
+    "en": "Church of St Demetrius in Skopje",
+    "zh": "斯科普里圣德米特里教堂实景"
+  },
+  "bridge-of-civilizations": {
+    "src": "/nearby/bridge-of-civilizations.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eye_Bridge_in_Skopje.jpg",
+    "en": "Bridge of Civilizations in Skopje",
+    "zh": "斯科普里文明桥实景"
+  },
+  "murat-pasha-mosque": {
+    "src": "/nearby/murat-pasha-mosque.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turska_%C4%8Car%C5%A1ija_%2842600415844%29.jpg",
+    "en": "Murat Pasha Mosque in Skopje",
+    "zh": "斯科普里穆拉特帕夏清真寺实景"
+  },
+  "porta-macedonia": {
+    "src": "/nearby/porta-macedonia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Porta_Makedonija_in_Skopje.JPG",
+    "en": "Porta Macedonia in Skopje",
+    "zh": "斯科普里马其顿门实景"
+  },
+  "woman-warrior-park": {
+    "src": "/nearby/woman-warrior-park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%B2%D0%BE_%D0%96%D0%B5%D0%BD%D0%B0_%D0%9F%D0%B0%D1%80%D0%BA_-_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_1.JPG",
+    "en": "Woman Warrior Park in Skopje",
+    "zh": "斯科普里女战士公园实景"
+  },
+  "st-clement-cathedral": {
+    "src": "/nearby/st-clement-cathedral.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Clement_of_Ohrid_Skopje.jpg",
+    "en": "Cathedral of St Clement of Ohrid in Skopje",
+    "zh": "斯科普里奥赫里德圣克莱门特主教座堂实景"
   }
 }

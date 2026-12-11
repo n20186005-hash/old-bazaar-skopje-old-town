@@ -4,8 +4,8 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
-import Hero from '@/components/Hero';
 import Footer from '@/components/Footer';
+import { bazaarStopQuestions } from '@/data/bazaar-stop-questions';
 import { routing } from '@/i18n/routing';
 import { canonicalMetadata, localizedPath, nearbyPlaces, nearbySlugs, placeDetails } from '@/lib/nearby';
 
@@ -49,17 +49,23 @@ export default async function NearbyDetail({ params }: Props) {
     place.faq,
     [place.guide.photoQuestion, place.photo],
     [place.guide.observeQuestion, place.guide.observe],
+    ...(bazaarStopQuestions[slug]?.[locale] ?? []),
   ];
   return (
     <>
-      <Header />
-      <main>
-        <Hero imageSrc={place.picture?.src} imageAlt={place.picture?.[locale]} mapsLink={place.map}
-          place={{title: place.title, subtitle: place.subtitle, hours: place.hours}} />
+      <Header solid compact />
+      <main className="pt-16">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-6">
+          <Link className="text-[var(--accent)] hover:underline" href={localizedPath(locale, '/nearby')}>{zh ? '周边游览' : 'Explore nearby'}</Link>
+          {place.picture && (
+            <img className="mt-5 w-full max-h-[70svh] rounded-xl object-contain bg-[var(--bg-tertiary)]" src={place.picture.src} alt={place.picture[locale]} />
+          )}
+        </div>
         <section className="section-padding bg-[var(--bg-primary)]">
           <div className="max-w-4xl mx-auto space-y-5">
-            <Link className="text-[var(--accent)] hover:underline" href={localizedPath(locale, '/nearby')}>{zh ? '周边游览' : 'Explore nearby'}</Link>
-            <h2 className="font-display text-3xl sm:text-4xl font-semibold">{zh ? '探索' + place.title : 'Explore ' + place.title}</h2>
+            <h1 className="font-display text-3xl sm:text-5xl font-semibold">{place.title}</h1>
+            <p className="text-xl text-[var(--text-secondary)]">{place.subtitle}</p>
+            <a className="text-[var(--accent)] hover:underline" href={place.map}>{zh ? '查看景点地图' : 'View the map'}</a>
             <p className="text-lg leading-relaxed">{place.guide.approach}</p>
             <h3 className="font-display text-2xl font-semibold">{zh ? '关于' + place.title : 'About ' + place.title}</h3>
             <p>{place.about}</p>

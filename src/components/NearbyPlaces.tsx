@@ -11,7 +11,7 @@ export default function NearbyPlaces({ locale, preview = false }: { locale: Loca
         {preview ? (
           <h2 className="font-display text-3xl sm:text-4xl font-semibold mb-5">{zh ? '周边游览' : 'Explore nearby'}</h2>
         ) : (
-          <h1 className="font-display text-4xl sm:text-6xl font-semibold mb-5">{zh ? '斯科普里旧巴扎周边游览' : 'Places to visit near Skopje Old Bazaar'}</h1>
+          <h2 className="font-display text-4xl sm:text-6xl font-semibold mb-5">{zh ? '斯科普里旧巴扎周边游览' : 'Places to visit near Skopje Old Bazaar'}</h2>
         )}
         <p className="mb-8 text-lg text-[var(--text-secondary)]">{zh ? '从瓦尔达尔河边的石桥出发，可去旧巴扎的古浴场、驿站和山上要塞，也可沿河前往市中心博物馆。' : 'Start at Stone Bridge for the former baths, merchants’ inns and hilltop fortress, or follow the Vardar to the city’s museums.'}</p>
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

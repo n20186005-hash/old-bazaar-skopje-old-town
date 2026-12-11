@@ -5,7 +5,7 @@ import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header({ solid = false }: { solid?: boolean }) {
+export default function Header({ solid = false, compact = false }: { solid?: boolean; compact?: boolean }) {
   const t = useTranslations('header');
   const heroT = useTranslations('hero');
   const locale = useLocale();
@@ -40,7 +40,7 @@ export default function Header({ solid = false }: { solid?: boolean }) {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         <a href={homePath} className="font-display text-lg font-semibold tracking-tight" style={{ color: opaque ? 'var(--text-primary)' : '#fff' }}>
-          {heroT('title')}
+          {compact ? (locale === 'zh' ? '首页' : 'Home') : heroT('title')}
         </a>
 
         <nav className="hidden lg:flex items-center gap-6">

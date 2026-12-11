@@ -937,5 +937,179 @@
         "zh": "EVN 电力公司 · 马特卡水电站沿革"
       }
     ]
+  },
+  "st-demetrius-church": {
+    "sources": [
+      {
+        "href": "https://macedonia-timeless.com/eng/about/about/did-you-know/church-st-dimitrija/",
+        "en": "Visitor reference",
+        "zh": "参观资料"
+      }
+    ],
+    "en": {
+      "history": "An Orthodox church beside the southern entrance to the Old Bazaar.",
+      "observe": "Look for the separate bell tower and the mosaic above the south entrance.",
+      "approach": "From the north end of Stone Bridge, cross the open square and look for the church enclosure below Kale.",
+      "advice": "Give services priority and ask before taking photographs inside.",
+      "photoQuestion": "Where should I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A stay near Macedonia Square makes it easy to link sights on both banks.",
+      "secondPhoto": "Try an oblique view from the public approach, keeping the walking route clear."
+    },
+    "zh": {
+      "history": "旧巴扎南入口旁的东正教教堂。",
+      "observe": "留意独立钟楼和南入口上方的镶嵌画。",
+      "approach": "从石桥北端穿过广场，在卡莱要塞下方找教堂院门。",
+      "advice": "礼拜优先，室内拍照前先征得同意。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "现场要看什么？",
+      "stay": "住在马其顿广场附近，步行可衔接两岸景点。",
+      "secondPhoto": "从公共入口的侧面拍摄，给路人留出通道。"
+    }
+  },
+  "bridge-of-civilizations": {
+    "sources": [
+      {
+        "href": "https://amm.org.mk/en/plan-your-visit/",
+        "en": "Visitor reference",
+        "zh": "参观资料"
+      }
+    ],
+    "en": {
+      "history": "A statue-lined Vardar crossing aligned with the Archaeological Museum.",
+      "observe": "The museum façade anchors the bridge axis, while the figures line the sides of the deck.",
+      "approach": "From Macedonia Square follow the south quay downstream and take the crossing facing the Archaeological Museum.",
+      "advice": "Walk to the riverbank first for a side view, then cross for the view toward the museum.",
+      "photoQuestion": "Where should I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A stay near Macedonia Square makes it easy to link sights on both banks.",
+      "secondPhoto": "Try an oblique view from the public approach, keeping the walking route clear."
+    },
+    "zh": {
+      "history": "瓦尔达尔河上直对考古博物馆、两侧排列雕像的人行桥。",
+      "observe": "博物馆立面落在桥面中轴线上，人物雕像沿两侧排列。",
+      "approach": "从马其顿广场沿南岸向下游走，找到正对考古博物馆的过河通道。",
+      "advice": "先到河岸侧看全桥，再走过桥拍博物馆正面。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "现场要看什么？",
+      "stay": "住在马其顿广场附近，步行可衔接两岸景点。",
+      "secondPhoto": "从公共入口的侧面拍摄，给路人留出通道。"
+    }
+  },
+  "murat-pasha-mosque": {
+    "sources": [
+      {
+        "href": "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Otomanskite-spomenici-ENG.pdf",
+        "en": "Visitor reference",
+        "zh": "参观资料"
+      }
+    ],
+    "en": {
+      "history": "A working mosque tucked among Old Bazaar shop lanes.",
+      "observe": "The minaret rises above a tight row of shopfronts, making the street approach part of the visit.",
+      "approach": "From Čifte Hammam continue through the shop lanes toward the minaret within the market.",
+      "advice": "Pause from the public lane and keep the entrance clear for worshippers.",
+      "photoQuestion": "Where should I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A stay near Macedonia Square makes it easy to link sights on both banks.",
+      "secondPhoto": "Try an oblique view from the public approach, keeping the walking route clear."
+    },
+    "zh": {
+      "history": "藏在旧巴扎店铺街巷中的礼拜场所。",
+      "observe": "宣礼塔从紧密相连的店面上方升起，适合把街巷和建筑一起看。",
+      "approach": "从奇夫泰双浴场沿商铺街巷前行，找市场内部的宣礼塔。",
+      "advice": "在公共巷道一侧停留，把入口通道留给礼拜者。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "现场要看什么？",
+      "stay": "住在马其顿广场附近，步行可衔接两岸景点。",
+      "secondPhoto": "从公共入口的侧面拍摄，给路人留出通道。"
+    }
+  },
+  "porta-macedonia": {
+    "sources": [
+      {
+        "href": "https://skopje.gov.mk/en_us",
+        "en": "Visitor reference",
+        "zh": "参观资料"
+      }
+    ],
+    "en": {
+      "history": "A freestanding arch on the south-bank walk from Macedonia Square.",
+      "observe": "Step back to read how the relief panels frame the central opening.",
+      "approach": "Leave Macedonia Square on 11 October Street and follow the pedestrian approach to the arch.",
+      "advice": "Allow a short exterior stop and use the public crossing for the park across the street.",
+      "photoQuestion": "Where should I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A stay near Macedonia Square makes it easy to link sights on both banks.",
+      "secondPhoto": "Try an oblique view from the public approach, keeping the walking route clear."
+    },
+    "zh": {
+      "history": "从马其顿广场沿南岸步行可到的独立拱门。",
+      "observe": "退到广场一侧，观察浮雕如何围合中央拱洞。",
+      "approach": "从马其顿广场走向十月十一日街，沿人行通道到拱门前。",
+      "advice": "安排一次短暂停留，从人行横道前往街对面的公园。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "现场要看什么？",
+      "stay": "住在马其顿广场附近，步行可衔接两岸景点。",
+      "secondPhoto": "从公共入口的侧面拍摄，给路人留出通道。"
+    }
+  },
+  "woman-warrior-park": {
+    "sources": [
+      {
+        "href": "https://skopje.gov.mk/en_us",
+        "en": "Visitor reference",
+        "zh": "参观资料"
+      }
+    ],
+    "en": {
+      "history": "A small civic green with memorial sculptures near Porta Macedonia.",
+      "observe": "Find the Woman Fighter monument by following the paths between the planted areas.",
+      "approach": "From Porta Macedonia use the pedestrian crossing on 11 October Street to enter the park.",
+      "advice": "Take a short park loop as a break between the arch and the Memorial House.",
+      "photoQuestion": "Where should I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A stay near Macedonia Square makes it easy to link sights on both banks.",
+      "secondPhoto": "Try an oblique view from the public approach, keeping the walking route clear."
+    },
+    "zh": {
+      "history": "马其顿门旁有纪念雕塑的小型城市绿地。",
+      "observe": "沿绿地之间的园路走，找女战士纪念雕塑。",
+      "approach": "从马其顿门经十月十一日街的人行横道进入公园。",
+      "advice": "在拱门与纪念馆之间安排一段园路散步。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "现场要看什么？",
+      "stay": "住在马其顿广场附近，步行可衔接两岸景点。",
+      "secondPhoto": "从公共入口的侧面拍摄，给路人留出通道。"
+    }
+  },
+  "st-clement-cathedral": {
+    "sources": [
+      {
+        "href": "https://macedonia-timeless.com/eng/",
+        "en": "Visitor reference",
+        "zh": "参观资料"
+      }
+    ],
+    "en": {
+      "history": "A modern Orthodox cathedral west of Macedonia Square.",
+      "observe": "The large central dome and repeating curved forms are easiest to compare from the open forecourt.",
+      "approach": "From Macedonia Square head west toward Partizanski Odredi Boulevard and approach from the public forecourt.",
+      "advice": "Make the forecourt your first stop and ask about visiting the interior around services.",
+      "photoQuestion": "Where should I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A stay near Macedonia Square makes it easy to link sights on both banks.",
+      "secondPhoto": "Try an oblique view from the public approach, keeping the walking route clear."
+    },
+    "zh": {
+      "history": "马其顿广场西侧的现代东正教主教座堂。",
+      "observe": "在开阔前庭比较中央大穹顶和多组重复的曲面。",
+      "approach": "从马其顿广场向西走到游击队大道一带，再从公共前庭接近教堂。",
+      "advice": "先看前庭外观，再向教堂人员确认礼拜前后的参观安排。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "现场要看什么？",
+      "stay": "住在马其顿广场附近，步行可衔接两岸景点。",
+      "secondPhoto": "从公共入口的侧面拍摄，给路人留出通道。"
+    }
   }
 }

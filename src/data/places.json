@@ -1207,5 +1207,227 @@
         "请单独安排峡谷行程，提前确定回程。若还想沿水库散步或乘船，另留时间。"
       ]
     }
+  },
+  "st-demetrius-church": {
+    "localName": "Црква „Св. Димитрија“",
+    "kind": "worship",
+    "source": "orthodox",
+    "next": "daut-pasha-hammam",
+    "minutes": 20,
+    "en": {
+      "title": "Church of St Demetrius",
+      "subtitle": "An Orthodox church beside the southern entrance to the Old Bazaar.",
+      "address": "From the north end of Stone Bridge, cross the open square and look for the church enclosure below Kale.",
+      "about": "Look for the separate bell tower and the mosaic above the south entrance.",
+      "walk": [
+        "From the north end of Stone Bridge, cross the open square and look for the church enclosure below Kale.",
+        "Give services priority and ask before taking photographs inside."
+      ],
+      "photo": "Look for the separate bell tower and the mosaic above the south entrance.",
+      "faq": [
+        "What should I do first?",
+        "Give services priority and ask before taking photographs inside."
+      ]
+    },
+    "zh": {
+      "title": "圣德米特里教堂",
+      "subtitle": "旧巴扎南入口旁的东正教教堂。",
+      "address": "从石桥北端穿过广场，在卡莱要塞下方找教堂院门。",
+      "about": "留意独立钟楼和南入口上方的镶嵌画。",
+      "walk": [
+        "从石桥北端穿过广场，在卡莱要塞下方找教堂院门。",
+        "礼拜优先，室内拍照前先征得同意。"
+      ],
+      "photo": "留意独立钟楼和南入口上方的镶嵌画。",
+      "faq": [
+        "参观时先做什么？",
+        "礼拜优先，室内拍照前先征得同意。"
+      ]
+    }
+  },
+  "bridge-of-civilizations": {
+    "localName": "Мост на цивилизациите",
+    "kind": "public",
+    "source": "city",
+    "next": "archaeological-museum",
+    "minutes": 15,
+    "en": {
+      "title": "Bridge of Civilizations",
+      "subtitle": "A statue-lined Vardar crossing aligned with the Archaeological Museum.",
+      "address": "From Macedonia Square follow the south quay downstream and take the crossing facing the Archaeological Museum.",
+      "about": "The museum façade anchors the bridge axis, while the figures line the sides of the deck.",
+      "walk": [
+        "From Macedonia Square follow the south quay downstream and take the crossing facing the Archaeological Museum.",
+        "Walk to the riverbank first for a side view, then cross for the view toward the museum."
+      ],
+      "photo": "The museum façade anchors the bridge axis, while the figures line the sides of the deck.",
+      "faq": [
+        "What should I do first?",
+        "Walk to the riverbank first for a side view, then cross for the view toward the museum."
+      ]
+    },
+    "zh": {
+      "title": "文明桥",
+      "subtitle": "瓦尔达尔河上直对考古博物馆、两侧排列雕像的人行桥。",
+      "address": "从马其顿广场沿南岸向下游走，找到正对考古博物馆的过河通道。",
+      "about": "博物馆立面落在桥面中轴线上，人物雕像沿两侧排列。",
+      "walk": [
+        "从马其顿广场沿南岸向下游走，找到正对考古博物馆的过河通道。",
+        "先到河岸侧看全桥，再走过桥拍博物馆正面。"
+      ],
+      "photo": "博物馆立面落在桥面中轴线上，人物雕像沿两侧排列。",
+      "faq": [
+        "参观时先做什么？",
+        "先到河岸侧看全桥，再走过桥拍博物馆正面。"
+      ]
+    }
+  },
+  "murat-pasha-mosque": {
+    "localName": "Мурат-пашина џамија",
+    "kind": "worship",
+    "source": "ottoman",
+    "next": "cifte-hammam",
+    "minutes": 15,
+    "en": {
+      "title": "Murat Pasha Mosque",
+      "subtitle": "A working mosque tucked among Old Bazaar shop lanes.",
+      "address": "From Čifte Hammam continue through the shop lanes toward the minaret within the market.",
+      "about": "The minaret rises above a tight row of shopfronts, making the street approach part of the visit.",
+      "walk": [
+        "From Čifte Hammam continue through the shop lanes toward the minaret within the market.",
+        "Pause from the public lane and keep the entrance clear for worshippers."
+      ],
+      "photo": "The minaret rises above a tight row of shopfronts, making the street approach part of the visit.",
+      "faq": [
+        "What should I do first?",
+        "Pause from the public lane and keep the entrance clear for worshippers."
+      ]
+    },
+    "zh": {
+      "title": "穆拉特帕夏清真寺",
+      "subtitle": "藏在旧巴扎店铺街巷中的礼拜场所。",
+      "address": "从奇夫泰双浴场沿商铺街巷前行，找市场内部的宣礼塔。",
+      "about": "宣礼塔从紧密相连的店面上方升起，适合把街巷和建筑一起看。",
+      "walk": [
+        "从奇夫泰双浴场沿商铺街巷前行，找市场内部的宣礼塔。",
+        "在公共巷道一侧停留，把入口通道留给礼拜者。"
+      ],
+      "photo": "宣礼塔从紧密相连的店面上方升起，适合把街巷和建筑一起看。",
+      "faq": [
+        "参观时先做什么？",
+        "在公共巷道一侧停留，把入口通道留给礼拜者。"
+      ]
+    }
+  },
+  "porta-macedonia": {
+    "localName": "Порта Македонија",
+    "kind": "public",
+    "source": "city",
+    "next": "macedonia-square",
+    "minutes": 10,
+    "en": {
+      "title": "Porta Macedonia",
+      "subtitle": "A freestanding arch on the south-bank walk from Macedonia Square.",
+      "address": "Leave Macedonia Square on 11 October Street and follow the pedestrian approach to the arch.",
+      "about": "Step back to read how the relief panels frame the central opening.",
+      "walk": [
+        "Leave Macedonia Square on 11 October Street and follow the pedestrian approach to the arch.",
+        "Allow a short exterior stop and use the public crossing for the park across the street."
+      ],
+      "photo": "Step back to read how the relief panels frame the central opening.",
+      "faq": [
+        "What should I do first?",
+        "Allow a short exterior stop and use the public crossing for the park across the street."
+      ]
+    },
+    "zh": {
+      "title": "马其顿门",
+      "subtitle": "从马其顿广场沿南岸步行可到的独立拱门。",
+      "address": "从马其顿广场走向十月十一日街，沿人行通道到拱门前。",
+      "about": "退到广场一侧，观察浮雕如何围合中央拱洞。",
+      "walk": [
+        "从马其顿广场走向十月十一日街，沿人行通道到拱门前。",
+        "安排一次短暂停留，从人行横道前往街对面的公园。"
+      ],
+      "photo": "退到广场一侧，观察浮雕如何围合中央拱洞。",
+      "faq": [
+        "参观时先做什么？",
+        "安排一次短暂停留，从人行横道前往街对面的公园。"
+      ]
+    }
+  },
+  "woman-warrior-park": {
+    "localName": "Парк Жена борец",
+    "kind": "public",
+    "source": "city",
+    "next": "porta-macedonia",
+    "minutes": 20,
+    "en": {
+      "title": "Woman Warrior Park",
+      "subtitle": "A small civic green with memorial sculptures near Porta Macedonia.",
+      "address": "From Porta Macedonia use the pedestrian crossing on 11 October Street to enter the park.",
+      "about": "Find the Woman Fighter monument by following the paths between the planted areas.",
+      "walk": [
+        "From Porta Macedonia use the pedestrian crossing on 11 October Street to enter the park.",
+        "Take a short park loop as a break between the arch and the Memorial House."
+      ],
+      "photo": "Find the Woman Fighter monument by following the paths between the planted areas.",
+      "faq": [
+        "What should I do first?",
+        "Take a short park loop as a break between the arch and the Memorial House."
+      ]
+    },
+    "zh": {
+      "title": "女战士公园",
+      "subtitle": "马其顿门旁有纪念雕塑的小型城市绿地。",
+      "address": "从马其顿门经十月十一日街的人行横道进入公园。",
+      "about": "沿绿地之间的园路走，找女战士纪念雕塑。",
+      "walk": [
+        "从马其顿门经十月十一日街的人行横道进入公园。",
+        "在拱门与纪念馆之间安排一段园路散步。"
+      ],
+      "photo": "沿绿地之间的园路走，找女战士纪念雕塑。",
+      "faq": [
+        "参观时先做什么？",
+        "在拱门与纪念馆之间安排一段园路散步。"
+      ]
+    }
+  },
+  "st-clement-cathedral": {
+    "localName": "Соборен храм „Св. Климент Охридски“",
+    "kind": "worship",
+    "source": "orthodox",
+    "next": "macedonia-square",
+    "minutes": 25,
+    "en": {
+      "title": "Cathedral of St Clement of Ohrid",
+      "subtitle": "A modern Orthodox cathedral west of Macedonia Square.",
+      "address": "From Macedonia Square head west toward Partizanski Odredi Boulevard and approach from the public forecourt.",
+      "about": "The large central dome and repeating curved forms are easiest to compare from the open forecourt.",
+      "walk": [
+        "From Macedonia Square head west toward Partizanski Odredi Boulevard and approach from the public forecourt.",
+        "Make the forecourt your first stop and ask about visiting the interior around services."
+      ],
+      "photo": "The large central dome and repeating curved forms are easiest to compare from the open forecourt.",
+      "faq": [
+        "What should I do first?",
+        "Make the forecourt your first stop and ask about visiting the interior around services."
+      ]
+    },
+    "zh": {
+      "title": "奥赫里德圣克莱门特主教座堂",
+      "subtitle": "马其顿广场西侧的现代东正教主教座堂。",
+      "address": "从马其顿广场向西走到游击队大道一带，再从公共前庭接近教堂。",
+      "about": "在开阔前庭比较中央大穹顶和多组重复的曲面。",
+      "walk": [
+        "从马其顿广场向西走到游击队大道一带，再从公共前庭接近教堂。",
+        "先看前庭外观，再向教堂人员确认礼拜前后的参观安排。"
+      ],
+      "photo": "在开阔前庭比较中央大穹顶和多组重复的曲面。",
+      "faq": [
+        "参观时先做什么？",
+        "先看前庭外观，再向教堂人员确认礼拜前后的参观安排。"
+      ]
+    }
   }
 }
