@@ -32,6 +32,7 @@ const conservationEN = 'The Cultural Heritage Protection Office and Conservation
 const conservationZH = '文化遗产保护办公室与斯科普里保护中心负责受保护古迹的相关保护事务。具体入口的日常开放由哪一方负责，请在该地点核实。';
 
 const sources = {
+  naturalHistory: ['https://www.musmacscinat.mk/en/', 'Natural History Museum – Skopje', '斯科普里自然历史博物馆', 'The Natural History Museum manages its exhibitions, admissions and group bookings.', '斯科普里自然历史博物馆负责展览、售票和团体预约。'],
   city: ['https://skopje.gov.mk/en_us', 'City of Skopje', '斯科普里市政府', 'The City of Skopje lists this as a city landmark. Check locally which office handles works or temporary access changes at this point.', '斯科普里市将此处列为城市地标。负责此处施工或临时通行调整的具体部门，请以现场告示为准。'],
   cityCulture: ['https://skopje.gov.mk/en_us/skopje/kulturni-ustanovi/', 'City of Skopje cultural institutions', '斯科普里市文化机构', '', ''],
   daut: ['https://nationalgallery.mk/daut-pasha-hamam/?lang=en', 'National Gallery · Daut Pasha Hamam', '国家美术馆 · 达乌特帕夏浴场', 'The National Gallery operates the former bath as an art venue and oversees exhibition access.', '北马其顿国家美术馆运营这座由古浴场改建的展馆，并负责展览开放。'],
@@ -64,6 +65,7 @@ const operators: Partial<Record<string, readonly [string, string]>> = {
 };
 
 const visitHours: Partial<Record<string, readonly [string, string]>> = {
+  'natural-history-museum': ['Tuesday to Sunday, 09:00–16:00. Closed Monday.', '周二至周日 09:00–16:00，周一闭馆。'],
   'cifte-hammam': ['The National Gallery lists 10:00–18:00. Confirm exhibition dates and opening days.', '国家美术馆公布时段为 10:00–18:00。请另查展期与开放日。'],
   'archaeological-museum': ['Tuesday–Sunday, 10:00–18:00. Confirm last entry before setting out.', '周二至周日 10:00–18:00，出发前确认最后入场时间。'],
   'mother-teresa-memorial-house': ['Monday–Friday 09:00–20:00, weekends 09:00–14:00. Last entry 15 minutes before closing.', '周一至周五 09:00–20:00，周末 09:00–14:00。关闭前 15 分钟停止入场。'],
@@ -104,7 +106,9 @@ export function placeDetails(slug: string, locale: Locale) {
     kind: kind[zh ? 1 : 0],
     hours: visitHours[slug]?.[zh ? 1 : 0] ?? kind[zh ? 3 : 2],
     picture: placePhotos[slug],
-    fees: kind[zh ? 5 : 4],
+    fees: slug === 'natural-history-museum'
+      ? (zh ? '馆方公布散客票价为 100 马其顿代纳尔。' : 'The museum lists individual admission at 100 MKD.')
+      : kind[zh ? 5 : 4],
     duration: zh ? `建议约 ${place.minutes} 分钟` : `Allow about ${place.minutes} minutes`,
     map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`,
     mapEmbed: `https://maps.google.com/maps?q=${encodeURIComponent(query)}&output=embed`,

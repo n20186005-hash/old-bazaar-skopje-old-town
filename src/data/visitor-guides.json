@@ -1111,5 +1111,92 @@
       "stay": "住在马其顿广场附近，步行可衔接两岸景点。",
       "secondPhoto": "从公共入口的侧面拍摄，给路人留出通道。"
     }
+  },
+  "skanderbeg-square": {
+    "sources": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Skanderbeg_Square,_Skopje",
+        "en": "Attraction reference",
+        "zh": "景点资料"
+      }
+    ],
+    "en": {
+      "history": "The monument depicts Skanderbeg, the fifteenth-century Albanian leader. The square connects the bazaar with the cultural venues nearer the Vardar.",
+      "observe": "Stand back to see the horse and rider together, then move to the side to compare the monument and the surrounding public space.",
+      "approach": "Approach from the Old Bazaar side and use the equestrian monument to orient yourself before taking a lane into the market.",
+      "advice": "Pause at the quieter edge of the square and use the signed lanes into the bazaar.",
+      "photoQuestion": "Where can I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A central stay makes it easy to combine this stop with visits on both sides of the Vardar.",
+      "secondPhoto": "From the edge of the plaza, photograph the statue with enough open space around the base to show its scale."
+    },
+    "zh": {
+      "history": "纪念像描绘的是十五世纪阿尔巴尼亚领袖斯坎德培。广场连接旧巴扎和靠近瓦尔达尔河的文化场馆。",
+      "observe": "退后看完整的马匹和骑士，再移到侧面观察纪念像与广场空间的关系。",
+      "approach": "从旧巴扎一侧走到广场，先借骑马纪念像辨认方向，再选一条巷道进入市场。",
+      "advice": "在广场人流较少的一侧停留，再沿有路标的街巷进入旧巴扎。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "到了该留意什么？",
+      "stay": "住在市中心，可把这里和瓦尔达尔河两岸的景点安排在同一天。",
+      "secondPhoto": "从广场边缘拍摄，在基座四周留一些空地，能看出雕像与广场的尺度。"
+    }
+  },
+  "isa-bey-mosque": {
+    "sources": [
+      {
+        "href": "https://haemus.org.mk/gazi-isa-bey-mosque/",
+        "en": "Attraction reference",
+        "zh": "景点资料"
+      }
+    ],
+    "en": {
+      "history": "The entrance inscription dates the mosque to 1475–76. The patron Isa Bey was a son of Ishak Bey, whose mosque is a separate stop in Skopje.",
+      "observe": "From the public approach, look for the entrance inscription and the sequence of domed volumes behind the porch.",
+      "approach": "Start at Sultan Murad Mosque and follow the map north to the gate of Isa Bey Mosque.",
+      "advice": "During prayers, view the exterior from the public approach and leave the gate clear.",
+      "photoQuestion": "Where can I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A central stay makes it easy to combine this stop with visits on both sides of the Vardar.",
+      "secondPhoto": "Photograph the porch from the approach so the entrance and the roofline appear in the same frame."
+    },
+    "zh": {
+      "history": "入口碑铭把建造时间指向 1475 至 1476 年。建造者伊萨贝伊是伊沙克贝伊之子，后者在斯科普里的清真寺是另一处景点。",
+      "observe": "从公共通道辨认入口碑铭，再观察门廊后方相连的穹顶。",
+      "approach": "从苏丹穆拉德清真寺出发，按专属地图向北走到伊萨贝伊清真寺院门。",
+      "advice": "赶上礼拜时，从公共通道观察外观，把院门留给礼拜者。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "到了该留意什么？",
+      "stay": "住在市中心，可把这里和瓦尔达尔河两岸的景点安排在同一天。",
+      "secondPhoto": "从进路拍门廊，让入口和屋顶轮廓留在同一画面里。"
+    }
+  },
+  "natural-history-museum": {
+    "sources": [
+      {
+        "href": "https://www.musmacscinat.mk/en/",
+        "en": "Attraction reference",
+        "zh": "景点资料"
+      }
+    ],
+    "en": {
+      "history": "The museum marked its centenary in 2026. Its collections document the natural world through specimens and exhibitions, with a focus on material from North Macedonia.",
+      "observe": "Start with the permanent displays and pick one group of specimens to compare closely before moving to the thematic exhibition.",
+      "approach": "Head west from the central squares toward City Park and find the museum entrance on Ilinden Boulevard.",
+      "advice": "Individuals can buy tickets at the museum. Organised groups must book in advance.",
+      "photoQuestion": "Where can I take a photo?",
+      "observeQuestion": "What should I look for?",
+      "stay": "A central stay makes it easy to combine this stop with visits on both sides of the Vardar.",
+      "secondPhoto": "Photograph the museum entrance to document the visit. Ask staff about photography in the galleries."
+    },
+    "zh": {
+      "history": "博物馆于 2026 年庆祝建馆百年。馆藏通过标本和展览记录自然界，尤以北马其顿的自然材料为重点。",
+      "observe": "先从常设展开始，选一组标本仔细比较，再看当天的专题展。",
+      "approach": "从市中心广场向西走往城市公园，在伊林登大道找博物馆入口。",
+      "advice": "散客可现场购票，组织团体须提前预约。",
+      "photoQuestion": "在哪里拍摄？",
+      "observeQuestion": "到了该留意什么？",
+      "stay": "住在市中心，可把这里和瓦尔达尔河两岸的景点安排在同一天。",
+      "secondPhoto": "可拍摄博物馆入口留作游览记录；进展厅后先向工作人员询问拍照规定。"
+    }
   }
 }

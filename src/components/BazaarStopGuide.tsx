@@ -1,10 +1,14 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import type { Locale } from '@/i18n/routing';
+import { r5Details } from '@/data/bazaar-r5-details';
 import { bazaarStopQuestions } from '@/data/bazaar-stop-questions';
 import { localizedPath, placeDetails } from '@/lib/nearby';
 
 const routes = {
+  'skanderbeg-square': ['macedonian-philharmonic', 'cifte-hammam'],
+  'isa-bey-mosque': ['sultan-murad-mosque', 'ishak-bey-mosque'],
+  'natural-history-museum': ['macedonia-square', 'city-park'],
   'st-demetrius-church': ['stone-bridge', 'daut-pasha-hammam'],
   'bridge-of-civilizations': ['stone-bridge', 'archaeological-museum'],
   'murat-pasha-mosque': ['cifte-hammam', 'mustafa-pasha-mosque'],
@@ -18,6 +22,9 @@ export function isBazaarStop(slug: string): slug is keyof typeof routes {
 }
 
 const experiences = {
+  'skanderbeg-square': { zh: '绕雕像基座看不同角度，再从广场边沿拍下骑士与周围街景。', en: 'Walk around the base for a side view, then photograph the rider and surrounding streets from the edge of the plaza.' },
+  'isa-bey-mosque': { zh: '从公共进路观察门廊和屋顶，不堵住门口。', en: 'Look at the porch and roofline from the public approach while keeping the entrance clear.' },
+  'natural-history-museum': { zh: '带孩子选择两组不同的标本，比较大小、外形和展签中的栖息地。', en: 'With children, choose two groups of specimens and compare size, form and the habitats described on the labels.' },
   'st-demetrius-church': {
     zh: '从石桥北岸的开阔处走到教堂围墙，再转往旧巴扎入口，可以在一小段步行里看到河岸、教堂和市集三种街景。',
     en: 'Walk from the open north landing of Stone Bridge to the church enclosure, then turn toward the bazaar entrance. The river, church and market make three distinct streetscapes on one short walk.',
@@ -45,6 +52,9 @@ const experiences = {
 } as const;
 
 const timing = {
+  'skanderbeg-square': { zh: ['白天来辨认骑马像与街巷入口。', '第一次走旧巴扎东侧，把这里当作识路和集合的一站。'], en: ['Come in daylight to locate the equestrian statue and the entrances to the lanes.', 'On a first walk along the eastern edge of the bazaar, use it as a meeting and orientation point.'] },
+  'isa-bey-mosque': { zh: ['白天看碑铭和穹顶；礼拜时在公共进路看外观。', '适合已经看过市场中心，想继续走访奥斯曼建筑的游客。'], en: ['Use daylight for the inscription and domes. During prayers, remain on the public approach.', 'It suits visitors who have seen the main market lanes and want to continue exploring Ottoman architecture.'] },
+  'natural-history-museum': { zh: ['优先安排周二至周日的上午，给闭馆前的展览和公园步行留出时间。', '亲子游或想在雨天安排室内活动时可优先考虑。'], en: ['Choose a Tuesday-to-Sunday morning for time in the galleries before closing and a walk in the park afterward.', 'It is a good fit for families or for an indoor visit on a rainy day.'] },
   'st-demetrius-church': {
     zh: ['白天看南门镶嵌画和钟楼。若想进堂，先看入口的礼拜和访客安排。', '适合从石桥进旧巴扎时看一处宗教建筑。赶美术馆入场时，可只在院外短停。'],
     en: ['Go in daylight for the south-door mosaic and bell tower. To see inside, check the service and visitor notices at the entrance.', 'This fits a walk into the Old Bazaar from Stone Bridge. If you are heading to a timed gallery visit, make it a short exterior stop.'],
@@ -83,6 +93,7 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof routes; locale: Locale }) {
   const place = placeDetails(slug, locale);
   const [before, after] = routes[slug];
+  const [context, route, plan] = r5Details[slug][locale];
   const [bestTime, worth] = timing[slug][locale];
   const copy = (zh: string, en: string) => locale === 'zh' ? zh : en;
   const nearby = localizedPath(locale, '/nearby');
@@ -116,6 +127,7 @@ export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof r
 
       <Section title={copy('为什么值得去', 'Why visit?')}>
         <p>{place.about}</p>
+        <p>{context}</p>
         {place.guide.history !== place.subtitle && <p>{place.guide.history}</p>}
         <p>{place.management}</p>
       </Section>
@@ -134,7 +146,7 @@ export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof r
 
       <Section title={copy('建议行程', 'Suggested itinerary')}>
         <p>{stopLink(before)} → {place.title} → {stopLink(after)}</p>
-        <ol className="list-decimal space-y-2 ps-6">{place.walk.map(step => <li key={step}>{step}</li>)}</ol>
+        <p>{route}</p>
       </Section>
 
       <Section title={copy('最佳到访时间', 'Best time to visit')}>
@@ -159,6 +171,7 @@ export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof r
 
       <Section title={copy('建议停留多久', 'How long do you need?')}>
         <p>{place.duration}{copy('。', '.')}</p>
+        <p>{plan}</p>
       </Section>
 
       <Section title={copy('适合你的行程吗', 'Is it worth adding to your itinerary?')}>

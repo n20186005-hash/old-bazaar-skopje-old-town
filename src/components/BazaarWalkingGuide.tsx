@@ -3,6 +3,9 @@ import type { Locale } from '@/i18n/routing';
 import { localizedPath, placeDetails } from '@/lib/nearby';
 
 const stops = [
+  ['skanderbeg-square', '在骑马像旁集合，再从广场走进旧巴扎。', 'Meet at the equestrian statue and use the square as an entrance to the bazaar.'],
+  ['isa-bey-mosque', '从苏丹穆拉德清真寺一带往北，留意门廊碑铭。', 'Walk north from Sultan Murad Mosque and look for the porch inscription.'],
+  ['natural-history-museum', '将展览和城市公园安排成独立的西线；周一闭馆。', 'Pair the exhibitions with City Park on a separate westward outing. The museum closes Mondays.'],
   ['stone-bridge', '从马其顿广场过河。在北桥头辨认古浴场的圆顶，再进入市场。', 'Cross from Macedonia Square. At the north landing, look for the bathhouse domes before entering the market.'],
   ['st-demetrius-church', '先看院外钟楼和南入口；有礼拜时把停留放在室外。', 'Look for the bell tower and south entrance. Keep this an exterior stop during services.'],
   ['daut-pasha-hammam', '从市场南入口进展馆；出发前先看国家美术馆的当期展览。', 'Enter from the southern bazaar approach. Check the National Gallery programme before planning time inside.'],

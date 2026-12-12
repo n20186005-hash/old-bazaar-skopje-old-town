@@ -1,4 +1,40 @@
 export const bazaarStopQuestions: Record<string, Record<'zh' | 'en', [string, string][]>> = {
+  'skanderbeg-square': {
+    zh: [
+      ['怎样找到广场中央的地标？', '进广场后找带石质基座的骑马像，可用它作集合点。'],
+      ['走去古浴场需要过河吗？', '广场和奇夫泰双浴场同在旧巴扎一侧。沿市场巷道走即可。'],
+      ['只到广场需要购票吗？', '从公共广场看雕像无需购票；进入附近展馆另按馆方安排。'],
+    ],
+    en: [
+      ['What landmark can I use as a meeting point?', 'Look for the equestrian statue on its stone base once you reach the square.'],
+      ['Do I cross the river to reach the former bathhouse?', 'The square and Čifte Hammam are on the bazaar side. Continue through the market lanes.'],
+      ['Do I need a ticket for the square?', 'You can see the statue from the public plaza free of charge. Nearby venues handle their own admissions.'],
+    ],
+  },
+  'isa-bey-mosque': {
+    zh: [
+      ['和伊沙克贝伊清真寺是同一处吗？', '两处各有院门。导航时选伊萨贝伊清真寺，下一站再用伊沙克贝伊清真寺的地图。'],
+      ['能与苏丹穆拉德清真寺一起走访吗？', '可以。先看苏丹穆拉德清真寺一带，再沿地图向北去伊萨贝伊清真寺。'],
+      ['哪一处细节最适合先看？', '先辨认门廊上方的入口碑铭，再退后看门廊与穹顶。'],
+    ],
+    en: [
+      ['Is this also Ishak Bey Mosque?', 'Each mosque has a separate gate. Use the Isa Bey map for this stop and the Ishak Bey map for the other.'],
+      ['Can I pair it with Sultan Murad Mosque?', 'Yes. Begin in the Sultan Murad Mosque area, then follow the map north.'],
+      ['Which architectural detail should I look for first?', 'Find the entrance inscription above the porch, then step back for the porch and domes together.'],
+    ],
+  },
+  'natural-history-museum': {
+    zh: [
+      ['散客怎么买票？', '在博物馆售票处购买。组织团体须提前联系馆方预约。'],
+      ['能周一参观吗？', '馆方公布周一闭馆。建议改到周二至周日 09:00–16:00。'],
+      ['怎么和城市公园安排在一起？', '从伊林登大道进博物馆，结束后沿城市公园步道散步；动物园另外入场。'],
+    ],
+    en: [
+      ['Where do individuals buy tickets?', 'Use the museum ticket office. Organised groups need to book with the museum in advance.'],
+      ['Can I visit on Monday?', 'The museum lists Monday as closed. Choose Tuesday to Sunday, 09:00–16:00.'],
+      ['How do I combine it with City Park?', 'Use the museum entrance on Ilinden Boulevard and walk in City Park afterward. The zoo has its own admission.'],
+    ],
+  },
   'st-demetrius-church': {
     zh: [
       ['和圣救世主教堂是同一个地方吗？', '两座教堂各有入口。圣德米特里教堂靠近石桥北桥头，去圣救世主教堂则要继续往市场内走。'],

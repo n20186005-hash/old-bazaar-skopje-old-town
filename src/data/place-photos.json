@@ -220,5 +220,23 @@
     "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Clement_of_Ohrid_Skopje.jpg",
     "en": "Cathedral of St Clement of Ohrid in Skopje",
     "zh": "斯科普里奥赫里德圣克莱门特主教座堂实景"
+  },
+  "skanderbeg-square": {
+    "src": "/nearby/skanderbeg-square.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Skenderbeg_Monument_in_Skopje%2C_Macedonia.jpg",
+    "en": "Skanderbeg Square in Skopje",
+    "zh": "斯科普里斯坎德培广场实景"
+  },
+  "isa-bey-mosque": {
+    "src": "/nearby/isa-bey-mosque.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Isa_Bey_mosque%2C_Skopje_%287811790794%29.jpg",
+    "en": "Isa Bey Mosque in Skopje",
+    "zh": "斯科普里伊萨贝伊清真寺实景"
+  },
+  "natural-history-museum": {
+    "src": "/nearby/natural-history-museum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macedonian_Museum_of_Natural_History.JPG",
+    "en": "Natural History Museum in Skopje",
+    "zh": "斯科普里自然历史博物馆实景"
   }
 }

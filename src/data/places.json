@@ -1429,5 +1429,116 @@
         "先看前庭外观，再向教堂人员确认礼拜前后的参观安排。"
       ]
     }
+  },
+  "skanderbeg-square": {
+    "localName": "Плоштад Скендербег",
+    "kind": "public",
+    "source": "city",
+    "next": "cifte-hammam",
+    "minutes": 20,
+    "en": {
+      "title": "Skanderbeg Square",
+      "subtitle": "A public square marked by an equestrian statue at the edge of the Old Bazaar.",
+      "address": "Approach from the Old Bazaar side and use the equestrian monument to orient yourself before taking a lane into the market.",
+      "about": "Stand back to see the horse and rider together, then move to the side to compare the monument and the surrounding public space.",
+      "walk": [
+        "Approach from the Old Bazaar side and use the equestrian monument to orient yourself before taking a lane into the market.",
+        "Pause at the quieter edge of the square and use the signed lanes into the bazaar."
+      ],
+      "photo": "From the edge of the plaza, photograph the statue with enough open space around the base to show its scale.",
+      "faq": [
+        "What should I do first?",
+        "Pause at the quieter edge of the square and use the signed lanes into the bazaar."
+      ]
+    },
+    "zh": {
+      "title": "斯坎德培广场",
+      "subtitle": "旧巴扎边缘的公共广场，以骑马纪念像为地标。",
+      "address": "从旧巴扎一侧走到广场，先借骑马纪念像辨认方向，再选一条巷道进入市场。",
+      "about": "退后看完整的马匹和骑士，再移到侧面观察纪念像与广场空间的关系。",
+      "walk": [
+        "从旧巴扎一侧走到广场，先借骑马纪念像辨认方向，再选一条巷道进入市场。",
+        "在广场人流较少的一侧停留，再沿有路标的街巷进入旧巴扎。"
+      ],
+      "photo": "从广场边缘拍摄，在基座四周留一些空地，能看出雕像与广场的尺度。",
+      "faq": [
+        "到了先做什么？",
+        "在广场人流较少的一侧停留，再沿有路标的街巷进入旧巴扎。"
+      ]
+    }
+  },
+  "isa-bey-mosque": {
+    "localName": "Иса-бегова џамија",
+    "kind": "worship",
+    "source": "ottoman",
+    "next": "sultan-murad-mosque",
+    "minutes": 20,
+    "en": {
+      "title": "Isa Bey Mosque",
+      "subtitle": "An Ottoman mosque north of Sultan Murad Mosque, in the area beyond the busiest bazaar lanes.",
+      "address": "Start at Sultan Murad Mosque and follow the map north to the gate of Isa Bey Mosque.",
+      "about": "From the public approach, look for the entrance inscription and the sequence of domed volumes behind the porch.",
+      "walk": [
+        "Start at Sultan Murad Mosque and follow the map north to the gate of Isa Bey Mosque.",
+        "During prayers, view the exterior from the public approach and leave the gate clear."
+      ],
+      "photo": "Photograph the porch from the approach so the entrance and the roofline appear in the same frame.",
+      "faq": [
+        "What should I do first?",
+        "During prayers, view the exterior from the public approach and leave the gate clear."
+      ]
+    },
+    "zh": {
+      "title": "伊萨贝伊清真寺",
+      "subtitle": "苏丹穆拉德清真寺以北、远离旧巴扎最繁忙巷道的奥斯曼清真寺。",
+      "address": "从苏丹穆拉德清真寺出发，按专属地图向北走到伊萨贝伊清真寺院门。",
+      "about": "从公共通道辨认入口碑铭，再观察门廊后方相连的穹顶。",
+      "walk": [
+        "从苏丹穆拉德清真寺出发，按专属地图向北走到伊萨贝伊清真寺院门。",
+        "赶上礼拜时，从公共通道观察外观，把院门留给礼拜者。"
+      ],
+      "photo": "从进路拍门廊，让入口和屋顶轮廓留在同一画面里。",
+      "faq": [
+        "到了先做什么？",
+        "赶上礼拜时，从公共通道观察外观，把院门留给礼拜者。"
+      ]
+    }
+  },
+  "natural-history-museum": {
+    "localName": "Природонаучен музеј",
+    "kind": "museum",
+    "source": "naturalHistory",
+    "next": "city-park",
+    "minutes": 60,
+    "en": {
+      "title": "Natural History Museum",
+      "subtitle": "A natural history museum by City Park, with permanent and thematic exhibitions.",
+      "address": "Head west from the central squares toward City Park and find the museum entrance on Ilinden Boulevard.",
+      "about": "Start with the permanent displays and pick one group of specimens to compare closely before moving to the thematic exhibition.",
+      "walk": [
+        "Head west from the central squares toward City Park and find the museum entrance on Ilinden Boulevard.",
+        "Individuals can buy tickets at the museum. Organised groups must book in advance."
+      ],
+      "photo": "Photograph the museum entrance to document the visit. Ask staff about photography in the galleries.",
+      "faq": [
+        "What should I do first?",
+        "Individuals can buy tickets at the museum. Organised groups must book in advance."
+      ]
+    },
+    "zh": {
+      "title": "自然历史博物馆",
+      "subtitle": "城市公园旁的自然历史博物馆，设有常设与专题展览。",
+      "address": "从市中心广场向西走往城市公园，在伊林登大道找博物馆入口。",
+      "about": "先从常设展开始，选一组标本仔细比较，再看当天的专题展。",
+      "walk": [
+        "从市中心广场向西走往城市公园，在伊林登大道找博物馆入口。",
+        "散客可现场购票，组织团体须提前预约。"
+      ],
+      "photo": "可拍摄博物馆入口留作游览记录；进展厅后先向工作人员询问拍照规定。",
+      "faq": [
+        "到了先做什么？",
+        "散客可现场购票，组织团体须提前预约。"
+      ]
+    }
   }
 }
