@@ -3,6 +3,7 @@ import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import BazaarStopGuide, { isBazaarStop } from '@/components/BazaarStopGuide';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { bazaarStopQuestions } from '@/data/bazaar-stop-questions';
@@ -33,6 +34,15 @@ export default async function NearbyDetail({ params }: Props) {
   const { locale, slug } = await params;
   if (!hasLocale(routing.locales, locale) || !Object.hasOwn(nearbyPlaces, slug)) notFound();
   setRequestLocale(locale);
+  if (isBazaarStop(slug)) {
+    return (
+      <>
+        <Header solid compact />
+        <main className="pt-16"><BazaarStopGuide slug={slug} locale={locale} /></main>
+        <Footer />
+      </>
+    );
+  }
 
   const place = placeDetails(slug, locale);
   const next = placeDetails(place.next, locale);
