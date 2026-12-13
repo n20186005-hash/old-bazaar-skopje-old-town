@@ -5,7 +5,13 @@ import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header({ solid = false, compact = false }: { solid?: boolean; compact?: boolean }) {
+type HeaderProps = {
+  solid?: boolean;
+  compact?: boolean;
+  attractionName?: string;
+};
+
+export default function Header({ solid = false, compact = false, attractionName }: HeaderProps) {
   const t = useTranslations('header');
   const heroT = useTranslations('hero');
   const locale = useLocale();
@@ -21,6 +27,7 @@ export default function Header({ solid = false, compact = false }: { solid?: boo
 
   const homePath = locale === 'zh' ? '/' : `/${locale}`;
   const links = [
+    ...(attractionName ? [{ href: homePath, label: locale === 'zh' ? '首页' : 'Home' }] : []),
     ...(['transportation', 'gallery', 'reviews', 'map'] as const).map((section) => ({
       href: `${homePath}#${section}`,
       label: t(section),
@@ -31,19 +38,25 @@ export default function Header({ solid = false, compact = false }: { solid?: boo
 
   return (
     <header
-      className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+      className={`${attractionName ? 'sticky' : 'fixed'} top-0 left-0 right-0 z-50 transition-all duration-300`}
       style={{
         background: opaque ? 'var(--bg-secondary)' : 'transparent',
         borderBottom: opaque ? '1px solid var(--border-color)' : 'none',
         backdropFilter: opaque ? 'blur(12px)' : 'none',
       }}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href={homePath} className="font-display text-lg font-semibold tracking-tight" style={{ color: opaque ? 'var(--text-primary)' : '#fff' }}>
-          {compact ? (locale === 'zh' ? '首页' : 'Home') : heroT('title')}
-        </a>
+      <div className={`max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between ${attractionName ? 'min-h-16 gap-3 py-2' : 'h-16'}`}>
+        {attractionName ? (
+          <span className="min-w-0 font-display text-base sm:text-lg leading-tight font-semibold text-[var(--text-primary)] [overflow-wrap:anywhere]">
+            {attractionName}
+          </span>
+        ) : (
+          <a href={homePath} className="font-display text-lg font-semibold tracking-tight" style={{ color: opaque ? 'var(--text-primary)' : '#fff' }}>
+            {compact ? (locale === 'zh' ? '首页' : 'Home') : heroT('title')}
+          </a>
+        )}
 
-        <nav className="hidden lg:flex items-center gap-6">
+        <nav className="hidden lg:flex shrink-0 items-center gap-6">
           {links.map(({ href, label }) => (
             <a key={href} href={href} className="text-sm font-medium transition-colors hover:underline"
               style={{ color: opaque ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}>
@@ -52,7 +65,7 @@ export default function Header({ solid = false, compact = false }: { solid?: boo
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <ThemeToggle />
           <LanguageToggle />
           <button

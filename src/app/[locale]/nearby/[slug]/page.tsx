@@ -37,8 +37,8 @@ export default async function NearbyDetail({ params }: Props) {
   if (isBazaarStop(slug)) {
     return (
       <>
-        <Header solid compact />
-        <main className="pt-16"><BazaarStopGuide slug={slug} locale={locale} /></main>
+        <Header solid attractionName={nearbyPlaces[slug][locale].title} />
+        <main><BazaarStopGuide slug={slug} locale={locale} /></main>
         <Footer />
       </>
     );
