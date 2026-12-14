@@ -1,3 +1,4 @@
+import walks from '@/data/stop-walks.json';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import type { Locale } from '@/i18n/routing';
@@ -100,10 +101,10 @@ export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof r
   const linkStyle = 'text-[var(--accent)] underline underline-offset-4';
   const stopLink = (id: string) => <Link className={linkStyle} href={`${nearby}/${id}`}>{placeDetails(id, locale).title}</Link>;
   const photos = place.picture;
+  const walk = walks[slug][locale];
+  const nextStop = placeDetails(after, locale);
   const faqs = [
-    place.faq,
-    [place.guide.photoQuestion, place.photo],
-    [place.guide.observeQuestion, place.guide.observe],
+    ...walk.questions,
     ...bazaarStopQuestions[slug][locale],
   ];
 
@@ -126,27 +127,44 @@ export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof r
       </Section>
 
       <Section title={copy('为什么值得去', 'Why visit?')}>
-        <p>{place.about}</p>
+
         <p>{context}</p>
         {place.guide.history !== place.subtitle && <p>{place.guide.history}</p>}
         <p>{place.management}</p>
       </Section>
 
       <Section title={copy('必看与必做', 'Best things to do')}>
-        <ol className="list-decimal space-y-4 ps-6">
-          <li><h3 className="font-semibold">{copy('看现场的建筑与布局', 'Look at the architecture and layout')}</h3><p>{place.guide.observe}</p></li>
-          <li><h3 className="font-semibold">{copy('换一个角度观察', 'Try another viewpoint')}</h3><p>{place.guide.secondPhoto}</p></li>
-          <li><h3 className="font-semibold">{copy('接着去哪', 'Where to go next')}</h3>{copy('步行前往', 'Walk to ')}{stopLink(after)}{copy('。', '.')}</li>
-        </ol>
+        {walk.highlights.map(([title, description], index) => (
+          <div key={title} className="space-y-2 pb-3">
+            <h3 className="font-display text-xl font-semibold">{index + 1}. {title}</h3>
+            <p>{description}</p>
+          </div>
+        ))}
       </Section>
 
       <Section title={copy('当地体验与拍摄', 'Local experiences and photography')}>
         <p>{experiences[slug][locale]}</p>
+        <p>{place.photo}</p>
       </Section>
 
       <Section title={copy('建议行程', 'Suggested itinerary')}>
         <p>{stopLink(before)} → {place.title} → {stopLink(after)}</p>
         <p>{route}</p>
+        {walk.itineraries.map(([title, description]) => (
+          <div key={title} className="border-s-2 border-[var(--accent)] ps-4 space-y-2">
+            <h3 className="text-lg font-semibold">{title}</h3>
+            <p>{description}</p>
+          </div>
+        ))}
+        {nextStop.picture && (
+          <figure className="space-y-2">
+            <img src={nextStop.picture.src} alt={nextStop.picture[locale]} loading="lazy" className="w-full max-h-96 rounded-lg object-contain bg-[var(--bg-tertiary)]" />
+            <figcaption className="text-sm">
+              {copy('沿途景点 · ', 'Along the route · ')}{stopLink(after)}
+              {nextStop.picture.source && <> · <a className={linkStyle} href={nextStop.picture.source}>{copy('图片来源', 'Photo source')}</a></>}
+            </figcaption>
+          </figure>
+        )}
       </Section>
 
       <Section title={copy('最佳到访时间', 'Best time to visit')}>
@@ -170,7 +188,7 @@ export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof r
       </Section>
 
       <Section title={copy('建议停留多久', 'How long do you need?')}>
-        <p>{place.duration}{copy('。', '.')}</p>
+
         <p>{plan}</p>
       </Section>
 
@@ -191,7 +209,11 @@ export default function BazaarStopGuide({ slug, locale }: { slug: keyof typeof r
       <Section title={copy('下一步', 'Continue exploring')}>
         <p>{stopLink(place.next)} · <Link className={linkStyle} href={nearby}>{copy('全部周边景点', 'All nearby places')}</Link></p>
         <h3 className="font-semibold">{copy('资料来源', 'Sources')}</h3>
-        <ul className="list-disc space-y-2 ps-6">{place.references.map(({ href, label }) => <li key={href}><a className={linkStyle} href={href}>{label}</a></li>)}</ul>
+        <ul className="list-disc space-y-2 ps-6">
+          {!place.references.some(ref => ref.href === walks[slug].source) && (
+            <li><a className={linkStyle} href={walks[slug].source}>{place.title} · {copy('延伸阅读', 'Further reading')}</a></li>
+          )}
+          {place.references.map(({ href, label }) => <li key={href}><a className={linkStyle} href={href}>{label}</a></li>)}</ul>
       </Section>
     </article>
   );
