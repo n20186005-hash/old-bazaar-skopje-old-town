@@ -29,9 +29,9 @@ export default async function HomePage({
       <main>
         <Hero />
         <Intro />
+        <Transportation />
         <NearbyPlaces locale={locale} preview />
         <InfoSection />
-        <Transportation />
         <Gallery />
         <Accommodation />
         <Reviews />
