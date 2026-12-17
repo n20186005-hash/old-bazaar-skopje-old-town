@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "斯科普里旧巴扎 Old Bazaar｜北马其顿首都的奥斯曼帝国时光机 - 必游历史与文化街区",
-    "description": "斯科普里旧巴扎完整旅游指南。包含开放时间、交通方式、景点介绍、照片和游客评价。"
+    "title": "斯科普里旧巴扎｜机场班车、石桥入口与步行路线",
+    "description": "从北马其顿斯科普里机场坐班车进城，沿河走到马其顿广场，过石桥进入旧巴扎。另附从 Bit Pazar 反向游览、拖行李下车和返程找站的方法。"
   },
   "header": {
     "home": "首页",
@@ -247,23 +247,23 @@
     ]
   },
   "transportation": {
-    "title": "交通方式",
+    "title": "怎么去斯科普里旧巴扎",
     "methods": [
       {
-        "type": "机场交通",
-        "description": "<strong>从斯科普里国际机场 (SKP) 出发：</strong><br/><strong>机场大巴 (Shuttle Bus)：</strong>乘坐机场大巴（由 WTransporter 等公司运营）前往市中心，建议在“假日酒店 (Holiday Inn)”站下车。下车后步行穿过马其顿广场和石桥，约 10-15 分钟即可抵达旧巴扎南侧主入口。单程车程约 30-40 分钟，票价约 3-4 欧元。<br/><strong>出租车/接机：</strong>机场外的官方正规出租车前往斯科普里市中心有固定的指导价（通常在 20-25 欧元 / 1200-1500 第纳尔左右）。车程约 25 分钟，您可以让司机直接将您送到旧巴扎边缘的达乌特帕夏浴场（南侧）或比特巴扎（北侧）下车。"
+        "type": "从斯科普里机场（SKP）进城",
+        "description": "<strong>去旧巴扎在哪站下车？</strong> 想先逛市中心，坐机场班车到 Holiday Inn 站（Filip Vtori Makedonski 5）。若要转乘长途客车，选 Central Bus Station 站（Nikola Karev 20）。两站都在巴扎外。<br/><br/><strong>落地后怎么看班次？</strong> 打开 <a href=\"https://eraktransporter.com/#timetable\" style=\"color:var(--accent);text-decoration:underline\">Erak Transporter</a> 时刻表，选 Airport → Skopje，再看落地当天是星期几。过了午夜就要看新一天的班次。出发前查一下<a href=\"https://airports.com.mk/en/transports/bus\" style=\"color:var(--accent);text-decoration:underline\">机场班车公告</a>。"
       },
       {
-        "type": "步行（极度推荐）",
-        "description": "旧巴扎与斯科普里新城区仅一河之隔。从市中心地标“马其顿广场 (Macedonia Square)”出发，步行穿过横跨发达河 (Vardar River) 的标志性石桥 (Stone Bridge)，仅需 3-5 分钟即可抵达旧巴扎的南侧主入口。"
+        "type": "从 Holiday Inn 或马其顿广场步行",
+        "description": "<strong>从哪座桥过瓦尔达尔河？</strong> 从 Holiday Inn 站走到河边，让河水一直在右手边，向西走到马其顿广场。已经在广场的话，直接找一排低矮石拱连成的<a href=\"/nearby/stone-bridge\" style=\"color:var(--accent);text-decoration:underline\">石桥</a>。<br/><br/><strong>过桥后怎么找到商铺街？</strong> 过桥到北岸，穿过桥头广场，朝<a href=\"/nearby/daut-pasha-hammam\" style=\"color:var(--accent);text-decoration:underline\">达乌特帕夏浴场</a>的圆顶走。浴场旁就是商铺小巷，即使美术馆闭馆，也能从外面进入街区。"
       },
       {
-        "type": "公交",
-        "description": "斯科普里公共交通便利，可乘坐多条城市红皮公交线路在巴扎北侧的比特巴扎 (Bit Pazar) 站下车，从北向南顺坡游览。"
+        "type": "坐市区公交到 Bit Pazar",
+        "description": "<strong>要先绕到石桥再开始逛吗？</strong> Bit Pazar 在旧巴扎北端。可以从果蔬市场一带出发，沿商铺小巷向南走到达乌特帕夏浴场，最后过石桥，在马其顿广场结束。<br/><br/><strong>时间只够停一处，怎么选？</strong> 把浴场作为过河前的最后一站，顺路看圆顶。时间宽裕的话，可以先从<a href=\"/nearby\" style=\"color:var(--accent);text-decoration:underline\">旧巴扎步行指南</a>里挑一处商队客栈庭院或清真寺，再往南走。"
       },
       {
-        "type": "打车",
-        "description": "斯科普里市区打车费用非常低廉。由于旧巴扎核心区是纯步行街（机动车禁行），建议让司机将您送到南侧的达乌特帕夏浴场 (Daut Pasha Hammam) 或北侧入口下车。"
+        "type": "拖行李与返程",
+        "description": "<strong>坐出租车在哪里下车方便？</strong> 先向住宿方问清车辆能靠近的入口。约在河边见面，可和司机商量在达乌特帕夏浴场附近允许停车的地方下车。住在市场一头则可约在 Bit Pazar。若酒店定位落在石板巷里，最后一段可能还要拖箱步行。<br/><br/><strong>逛完怎么回机场班车站？</strong> 从浴场原路过石桥，到了马其顿广场一侧左转，沿河向东回到 Holiday Inn 附近。离开巴扎前先看运营方的站点地图，并切到 Skopje → Airport 核对返程班次。"
       }
     ]
   }

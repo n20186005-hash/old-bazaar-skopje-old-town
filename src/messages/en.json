@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Skopje Old Bazaar | Time Machine to the Ottoman Empire - Must-Visit Historical & Cultural District",
-    "description": "Complete guide to Skopje Old Bazaar in North Macedonia. Hours, directions, photos and reviews."
+    "title": "Skopje Old Bazaar | Airport Bus, Stone Bridge & Walking Guide",
+    "description": "Walk from Macedonia Square to Skopje Old Bazaar in North Macedonia. Find the airport shuttle stop, enter from Bit Pazar or the Stone Bridge, and plan the return trip."
   },
   "header": {
     "home": "Home",
@@ -247,23 +247,23 @@
     ]
   },
   "transportation": {
-    "title": "Transportation",
+    "title": "How to get to Skopje Old Bazaar",
     "methods": [
       {
-        "type": "Airport Transport",
-        "description": "<strong>From Skopje International Airport (SKP):</strong><br/><strong>Shuttle Bus:</strong> Take the airport shuttle bus (operated by WTransporter and others) to the city center. It is recommended to get off at the \"Holiday Inn\" stop. After getting off, walk across Macedonia Square and the Stone Bridge, and you will arrive at the main south entrance of the Old Bazaar in about 10-15 minutes. The one-way trip takes about 30-40 minutes and costs about 3-4 euros.<br/><strong>Taxi/Transfer:</strong> Official taxis outside the airport have a fixed guide price to Skopje city center (usually around 20-25 euros / 1200-1500 MKD). The ride takes about 25 minutes. You can ask the driver to drop you off directly at the edge of the Old Bazaar at Daut Pasha Hammam (south side) or Bit Pazar (north side)."
+        "type": "From Skopje Airport (SKP)",
+        "description": "<strong>Which stop serves the Old Bazaar?</strong> For a walk through the centre, take the shuttle to Holiday Inn (Filip Vtori Makedonski 5). Choose Central Bus Station (Nikola Karev 20) if you need an onward coach. Neither stop is inside the bazaar.<br/><br/><strong>Which departure should I look up?</strong> On the <a href=\"https://eraktransporter.com/#timetable\" style=\"color:var(--accent);text-decoration:underline\">Erak Transporter</a> timetable, select Airport → Skopje and the weekday you land. After midnight, use the new day. Check the <a href=\"https://airports.com.mk/en/transports/bus\" style=\"color:var(--accent);text-decoration:underline\">airport bus information</a> for service changes."
       },
       {
-        "type": "Walking (Highly Recommended)",
-        "description": "The Old Bazaar is only separated by a river from the new town of Skopje. From the city center landmark \"Macedonia Square\", walk across the iconic Stone Bridge over the Vardar River, and you can reach the main south entrance of the Old Bazaar in just 3-5 minutes."
+        "type": "On foot from Holiday Inn or Macedonia Square",
+        "description": "<strong>Where do I cross the Vardar?</strong> From Holiday Inn, walk west along the river with the water on your right until you reach Macedonia Square. If you are already in the square, head straight for the low stone arches of the <a href=\"/en/nearby/stone-bridge\" style=\"color:var(--accent);text-decoration:underline\">Stone Bridge</a>.<br/><br/><strong>How do I find the first shopping lanes?</strong> Cross to the north bank and continue through the square towards the domes of <a href=\"/en/nearby/daut-pasha-hammam\" style=\"color:var(--accent);text-decoration:underline\">Daut Pasha Hammam</a>. The lanes begin beside the bathhouse. You can follow them even when the gallery is closed."
       },
       {
-        "type": "Public Bus",
-        "description": "Skopje's public transportation is convenient. You can take multiple city red bus lines and get off at the Bit Pazar station on the north side of the bazaar, then explore from north to south downhill."
+        "type": "Arriving at Bit Pazar by city bus",
+        "description": "<strong>Should I walk back to the bridge to start?</strong> Bit Pazar is at the northern end. Start by the produce market and walk south through the shop lanes towards Daut Pasha Hammam. Cross the Stone Bridge last to finish in Macedonia Square.<br/><br/><strong>What if I only have time for one stop?</strong> Use the bathhouse as your last stop before the river. If you have longer, pick a courtyard or a mosque from the <a href=\"/en/nearby\" style=\"color:var(--accent);text-decoration:underline\">Old Bazaar walking guide</a> before heading south."
       },
       {
-        "type": "Taxi",
-        "description": "Taxi fares in Skopje city are very low. Since the core area of the Old Bazaar is a pure pedestrian street (no motor vehicles allowed), it is recommended to ask the driver to drop you off at Daut Pasha Hammam on the south side or the north entrance."
+        "type": "Luggage and the return journey",
+        "description": "<strong>Where should a taxi leave me?</strong> Ask your host for the nearest vehicle access to your entrance. For a meeting near the river, agree on a legal drop-off near Daut Pasha Hammam. For the market end, use Bit Pazar. A hotel pin in a cobbled lane may still mean a walk with your bags.<br/><br/><strong>How do I get back to the airport bus?</strong> From the bathhouse, retrace your route across the Stone Bridge. Turn left on the square side and follow the river east towards Holiday Inn. Check the operator’s stop map and Skopje → Airport timetable before leaving the lanes."
       }
     ]
   }
