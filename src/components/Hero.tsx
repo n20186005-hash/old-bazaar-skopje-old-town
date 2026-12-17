@@ -71,7 +71,7 @@ export default function Hero({
               {!place && (
                 <a
                   href="#transportation"
-                  className="flex items-center gap-1.5 bg-white/15 backdrop-blur-sm rounded-full px-4 py-2 hover:bg-white/25 transition-colors"
+                  className="flex items-center gap-1.5 bg-[#00665f] rounded-full px-4 py-2 hover:bg-[#004f4a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white transition-colors"
                 >
                   <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M12 4v16m-7-7 7 7 7-7" />
