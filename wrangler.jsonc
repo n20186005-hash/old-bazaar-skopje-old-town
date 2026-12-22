@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "old-bazaar-skopje-old-town",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "old-bazaar-skopje-old-town"
+    }
+  ],
+  // The preview uses the bundled site and assets with OpenNext's default
+  // cache and queue. It does not need a binding to the production Worker.
+  "previews": {}
+}

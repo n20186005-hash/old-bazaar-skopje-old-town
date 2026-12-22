@@ -183,11 +183,11 @@
     },
     "analytics": {
       "title": "分析 Cookie",
-      "description": "帮助我们了解访问者如何与网站互动。"
+      "description": "在此浏览器中保存分析偏好。此设置不会启动分析追踪。"
     },
     "marketing": {
       "title": "营销 Cookie",
-      "description": "用于跨网站追踪访问者。"
+      "description": "在此浏览器中保存营销偏好。此设置不会启动营销追踪。"
     },
     "save": "保存偏好设置",
     "saved": "偏好设置已保存！"

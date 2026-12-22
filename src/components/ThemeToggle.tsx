@@ -1,28 +1,34 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useEffect, useSyncExternalStore } from 'react';
+
+function subscribeToTheme(onChange: () => void) {
+  const observer = new MutationObserver(onChange);
+  observer.observe(document.documentElement, { attributeFilter: ['data-theme'] });
+  return () => observer.disconnect();
+}
+
+function isDarkTheme() {
+  return document.documentElement.dataset.theme === 'dark';
+}
 
 export default function ThemeToggle() {
-  const [dark, setDark] = useState(false);
+  const dark = useSyncExternalStore(subscribeToTheme, isDarkTheme, () => false);
 
   useEffect(() => {
-    const saved = localStorage.getItem('theme');
-    if (saved === 'dark') {
-      setDark(true);
-      document.documentElement.setAttribute('data-theme', 'dark');
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.dataset.theme = 'dark';
     }
   }, []);
 
   function toggle() {
-    const next = !dark;
-    setDark(next);
-    if (next) {
-      document.documentElement.setAttribute('data-theme', 'dark');
-      localStorage.setItem('theme', 'dark');
+    const theme = isDarkTheme() ? 'light' : 'dark';
+    if (theme === 'dark') {
+      document.documentElement.dataset.theme = theme;
     } else {
-      document.documentElement.removeAttribute('data-theme');
-      localStorage.setItem('theme', 'light');
+      delete document.documentElement.dataset.theme;
     }
+    localStorage.setItem('theme', theme);
   }
 
   return (

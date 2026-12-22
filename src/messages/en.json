@@ -183,11 +183,11 @@
     },
     "analytics": {
       "title": "Analytics Cookies",
-      "description": "Help us understand how visitors interact with the site."
+      "description": "Saves your analytics preference in this browser. This setting does not start analytics."
     },
     "marketing": {
       "title": "Marketing Cookies",
-      "description": "Used to track visitors across websites."
+      "description": "Saves your marketing preference in this browser. This setting does not start marketing tracking."
     },
     "save": "Save Preferences",
     "saved": "Preferences saved!"

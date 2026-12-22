@@ -1,7 +1,36 @@
 'use client';
 
 import { useTranslations, useLocale } from 'next-intl';
-import { useState, useEffect } from 'react';
+import { useState, useSyncExternalStore } from 'react';
+
+const cookiePreferenceKey = 'cookiePrefs';
+
+type CookiePreferences = { analytics: boolean; marketing: boolean };
+
+function subscribeToPreferences(onChange: () => void) {
+  function handleStorage(event: StorageEvent) {
+    if (event.key === cookiePreferenceKey || event.key === null) onChange();
+  }
+  window.addEventListener('storage', handleStorage);
+  return () => window.removeEventListener('storage', handleStorage);
+}
+
+function readStoredPreferences() {
+  try {
+    return localStorage.getItem(cookiePreferenceKey) ?? '{}';
+  } catch {
+    return '{}';
+  }
+}
+
+function parsePreferences(value: string): CookiePreferences {
+  try {
+    const stored = JSON.parse(value);
+    return { analytics: Boolean(stored?.analytics), marketing: Boolean(stored?.marketing) };
+  } catch {
+    return { analytics: false, marketing: false };
+  }
+}
 
 function CookieToggle({
   label,
@@ -55,20 +84,15 @@ export default function CookieSettingsClient() {
   const locale = useLocale();
   const homeHref = locale === 'it' ? '/' : `/${locale}`;
 
-  const [analytics, setAnalytics] = useState(false);
-  const [marketing, setMarketing] = useState(false);
+  const stored = useSyncExternalStore(subscribeToPreferences, readStoredPreferences, () => '{}');
+  const [draft, setDraft] = useState<CookiePreferences | null>(null);
   const [saved, setSaved] = useState(false);
-
-  useEffect(() => {
-    try {
-      const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-      if (prefs.analytics) setAnalytics(true);
-      if (prefs.marketing) setMarketing(true);
-    } catch {}
-  }, []);
+  const preferences = draft ?? parsePreferences(stored);
+  const { analytics, marketing } = preferences;
 
   function handleSave() {
-    localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, marketing }));
+    localStorage.setItem(cookiePreferenceKey, JSON.stringify(preferences));
+    setDraft(null);
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }
@@ -107,13 +131,13 @@ export default function CookieSettingsClient() {
             label={t('analytics.title')}
             description={t('analytics.description')}
             enabled={analytics}
-            onToggle={() => setAnalytics(!analytics)}
+            onToggle={() => setDraft({ ...preferences, analytics: !analytics })}
           />
           <CookieToggle
             label={t('marketing.title')}
             description={t('marketing.description')}
             enabled={marketing}
-            onToggle={() => setMarketing(!marketing)}
+            onToggle={() => setDraft({ ...preferences, marketing: !marketing })}
           />
         </div>
 
